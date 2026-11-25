@@ -1,107 +1,291 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Avax Staking | Calculate AVAX Rewards After Fees</title>
-<meta name="description" content="Calculate your Avax Staking rewards in AVAX. Compare staking periods, adjust APR and validator fees, and see your annual income from a 25 AVAX minimum.">
-<meta name="robots" content="index,follow,max-image-preview:large">
-<meta name="theme-color" content="#faf9f7">
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Avax Staking — delegate AVAX to a validator</title>
+<meta name="description" content="Avax staking interface for AVAX holders: compare delegating, running a validator and liquid staking, then sign from your own wallet. Non-custodial.">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#120f10">
 <link rel="canonical" href="https://avax-staking.github.io/">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="assets/site.css">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="en_US">
-<meta property="og:title" content="Avax Staking | Calculate AVAX Rewards After Fees">
-<meta property="og:description" content="Your stake. Your term. Your AVAX rewards. Calculate annual income, compare durations, and see the effect of validator fees.">
-<meta property="og:url" content="https://avax-staking.github.io/">
-<meta property="og:image" content="https://avax-staking.github.io/og.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Avax Staking rewards calculator with annual AVAX income and validator fees">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Avax Staking | Calculate AVAX Rewards After Fees">
-<meta name="twitter:description" content="Calculate AVAX rewards, compare staking terms, and see your annual income after validator fees.">
-<meta name="twitter:image" content="https://avax-staking.github.io/og.png">
-<meta name="twitter:image:alt" content="Avax Staking rewards calculator with annual AVAX income and validator fees">
-<script src="assets/calculator.js" defer></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://avax-staking.github.io/#website", "url": "https://avax-staking.github.io/", "name": "Website", "inLanguage": "en"}, {"@type": "WebPage", "@id": "https://avax-staking.github.io/#webpage", "url": "https://avax-staking.github.io/", "name": "Avax Staking | Calculate AVAX Rewards After Fees", "description": "Calculate AVAX staking rewards by amount, APR, duration, and validator reward fee.", "isPartOf": {"@id": "https://avax-staking.github.io/#website"}, "breadcrumb": {"@id": "https://avax-staking.github.io/#breadcrumb"}, "mainEntity": {"@id": "https://avax-staking.github.io/#calculator"}, "hasPart": {"@id": "https://avax-staking.github.io/#faq"}, "inLanguage": "en", "primaryImageOfPage": {"@type": "ImageObject", "url": "https://avax-staking.github.io/og.png", "width": 1200, "height": 630}, "datePublished": "2026-10-09", "dateModified": "2026-10-09"}, {"@type": "SoftwareApplication", "@id": "https://avax-staking.github.io/#calculator", "name": "Avax Staking Rewards Calculator", "url": "https://avax-staking.github.io/#calculator", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript for interactive calculations.", "description": "Calculate simple-interest AVAX staking rewards after validator fees using an amount, annual percentage rate, and staking duration.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "featureList": ["AVAX annual rewards calculation", "Staking duration comparison", "Validator reward fee calculation"], "inLanguage": "en"}, {"@type": "BreadcrumbList", "@id": "https://avax-staking.github.io/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://avax-staking.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Staking", "item": "https://avax-staking.github.io/dashboard/"}, {"@type": "ListItem", "position": 3, "name": "Avax Staking", "item": "https://avax-staking.github.io/"}]}, {"@type": "FAQPage", "@id": "https://avax-staking.github.io/#faq", "url": "https://avax-staking.github.io/#faq", "isPartOf": {"@id": "https://avax-staking.github.io/#webpage"}, "name": "Avax Staking FAQ", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "What is the minimum amount for Avax Staking?", "acceptedAnswer": {"@type": "Answer", "text": "Native delegation starts at 25 AVAX. Running a Primary Network validator requires 2,000 AVAX. Keep additional AVAX available for transaction fees."}}, {"@type": "Question", "name": "How much can I earn staking 1,000 AVAX?", "acceptedAnswer": {"@type": "Answer", "text": "At a gross APR of 6.50% and a 2% validator fee, 1,000 AVAX produces 65 AVAX in gross annual rewards. The validator fee is 1.30 AVAX, leaving 63.70 AVAX in annual rewards before network transaction costs. Change the APR and fee in the calculator to compare returns."}}, {"@type": "Question", "name": "When are AVAX staking rewards paid?", "acceptedAnswer": {"@type": "Answer", "text": "Native delegation rewards are paid at the end of the delegation term when the validator meets the reward requirements. The staked AVAX returns at maturity. Annualized income expresses a yearly rate; the payout follows your chosen end date."}}, {"@type": "Question", "name": "Can I withdraw AVAX before my staking term ends?", "acceptedAnswer": {"@type": "Answer", "text": "Native AVAX stays locked until the end date confirmed in the staking transaction. Choose a term that matches when you need access to your tokens. Liquid staking follows the withdrawal and redemption rules of the protocol you select."}}, {"@type": "Question", "name": "What is the difference between AVAX staking APR and APY?", "acceptedAnswer": {"@type": "Answer", "text": "APR expresses annual rewards without reinvestment. APY includes the effect of compounding. Native AVAX rewards arrive at the end of a term; earning rewards on those rewards requires staking them again. This calculator uses APR and simple interest."}}, {"@type": "Question", "name": "Which chain is used for native AVAX staking?", "acceptedAnswer": {"@type": "Answer", "text": "Native staking uses the Avalanche P-Chain. Move AVAX from the C-Chain to the P-Chain with a cross-chain transfer before delegating. Keep enough AVAX available for the export, import, and staking transaction fees."}}, {"@type": "Question", "name": "How do validator fees affect my AVAX rewards?", "acceptedAnswer": {"@type": "Answer", "text": "The delegation fee is a percentage of the reward. A 2% fee on 65 AVAX in gross rewards is 1.30 AVAX, leaving 63.70 AVAX. The stake amount stays separate from this reward fee. Network transaction fees are additional."}}, {"@type": "Question", "name": "How do I choose a validator for AVAX staking?", "acceptedAnswer": {"@type": "Answer", "text": "Compare observed uptime, fee, available delegation capacity, and staking end date. Your entire delegation must fit within the validator's active term. The reward uptime threshold is 90% for validations starting at or after the September 22, 2026 Helicon activation; earlier validations retain the 80% threshold."}}]}]}</script>
+<meta property="og:type" content="website"><meta property="og:site_name" content="Avax Staking"><meta property="og:title" content="Avax Staking — delegate AVAX to a validator"><meta property="og:description" content="Avax staking interface for AVAX holders: compare delegating, running a validator and liquid staking, then sign from your own wallet. Non-custodial."><meta property="og:url" content="https://avax-staking.github.io/"><meta property="og:image" content="https://avax-staking.github.io/og-image.png">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Avax Staking — delegate AVAX to a validator"><meta name="twitter:description" content="Avax staking interface for AVAX holders: compare delegating, running a validator and liquid staking, then sign from your own wallet. Non-custodial."><meta name="twitter:image" content="https://avax-staking.github.io/og-image.png">
+<link rel="icon" type="image/svg+xml" href="icon.svg">
+<link rel="apple-touch-icon" href="icon.svg">
+<link rel="manifest" href="manifest.webmanifest">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://avax-staking.github.io/#organization","name":"Avax Staking","url":"https://avax-staking.github.io/","description":"Avax staking interface for AVAX holders: compare delegating, running a validator and liquid staking, then sign from your own wallet. Non-custodial.","logo":{"@type":"ImageObject","@id":"https://avax-staking.github.io/#logo","url":"https://avax-staking.github.io/icon.svg","caption":"Avax Staking"}},{"@type":"WebSite","@id":"https://avax-staking.github.io/#website","url":"https://avax-staking.github.io/","publisher":{"@id":"https://avax-staking.github.io/#organization"},"name":"Avax Staking"},{"@type":"WebPage","@id":"https://avax-staking.github.io/#webpage","url":"https://avax-staking.github.io/","publisher":{"@id":"https://avax-staking.github.io/#organization"},"name":"Avax Staking — delegate AVAX to a validator","isPartOf":{"@id":"https://avax-staking.github.io/#website"},"mainEntity":{"@id":"https://avax-staking.github.io/#app"},"breadcrumb":{"@id":"https://avax-staking.github.io/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://avax-staking.github.io/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://avax-staking.github.io/"},{"@type":"ListItem","position":2,"name":"Avax Staking","item":"https://avax-staking.github.io/"}]},{"@type":"WebApplication","@id":"https://avax-staking.github.io/#app","url":"https://avax-staking.github.io/","publisher":{"@id":"https://avax-staking.github.io/#organization"},"name":"Avax Staking","applicationCategory":"FinanceApplication","operatingSystem":"Web","description":"Avax staking interface for AVAX holders: compare delegating, running a validator and liquid staking, then sign from your own wallet. Non-custodial.","isPartOf":{"@id":"https://avax-staking.github.io/#website"}},{"@type":"FAQPage","@id":"https://avax-staking.github.io/#faq","isPartOf":{"@id":"https://avax-staking.github.io/#webpage"},"about":{"@id":"https://avax-staking.github.io/#app"},"name":"Avax Staking FAQ","mainEntity":[{"@type":"Question","name":"How does AVAX staking work?","acceptedAnswer":{"@type":"Answer","text":"You lock AVAX for a set period to support the validators that secure Avalanche, and in return you earn staking rewards. You can delegate to an existing validator, run your own, or use a liquid staking protocol."}},{"@type":"Question","name":"How long is AVAX locked when I delegate?","acceptedAnswer":{"@type":"Answer","text":"You choose the period when you delegate, from about two weeks up to one year. The AVAX stays locked until the period ends and cannot be withdrawn early."}},{"@type":"Question","name":"When are staking rewards paid?","acceptedAnswer":{"@type":"Answer","text":"Delegation rewards are paid at the end of the chosen period, together with your returned principal. Nothing is paid out during the lock, and a validator\u0027s delegation fee is deducted from the reward."}},{"@type":"Question","name":"Do I need to run a node to stake AVAX?","acceptedAnswer":{"@type":"Answer","text":"No. Delegating to a validator or using liquid staking needs only a wallet. Running a validator requires a much larger stake and a node that meets uptime requirements."}},{"@type":"Question","name":"Why keep some AVAX on the C-Chain?","acceptedAnswer":{"@type":"Answer","text":"Gas for transactions on the C-Chain is paid in AVAX. If all your AVAX sits on the P-Chain in a stake, you will not be able to pay for C-Chain activity until the lock ends."}},{"@type":"Question","name":"What is liquid AVAX staking?","acceptedAnswer":{"@type":"Answer","text":"You deposit AVAX into a protocol and receive a liquid token that represents your stake. The token can be held or moved while the AVAX remains staked, but it adds smart-contract risk and its market price can differ from the AVAX behind it."}}]}]}
+</script>
+<style>
+@font-face{font-family:'Inter';src:url('assets/inter.woff2') format('woff2');font-weight:400 700;font-display:swap}
+@font-face{font-family:'Space Grotesk';src:url('assets/space-grotesk.woff2') format('woff2');font-weight:500 700;font-display:swap}
+:root{
+ --bg:#120f10;--card:#1b1718;--ink:#f2f0f5;--muted:#9a96a3;--faint:#5f5c68;
+ --line:#272123;--line-2:#322b2d;--panel:#201b1c;--panel-2:#2a2426;
+ --accent:#d8343c;--accent-hover:#c02d35;--accent-ink:#ff8f8f;--accent-soft:#3a1f22;--accent-on:#ffffff;--promo:#221718;--text-2:#c7c4cd;
+ --shadow:0 1px 0 rgba(255,255,255,.04) inset,0 24px 56px -32px rgba(0,0,0,.7);--pico-bg:#2a2426;--pico-ring:rgba(255,255,255,.08);
+ --ease:cubic-bezier(.2,.7,.2,1);
+ --head:"Space Grotesk","Arial",sans-serif;--body:"Inter","Arial",sans-serif;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;color:var(--ink);font:15px/1.6 var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden;background:var(--bg)}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse 90% 60% at 50% -10%,rgba(232,65,66,.20),transparent 70%),radial-gradient(rgba(255,255,255,.045) 1px,transparent 1.6px) 0 0/20px 20px;-webkit-mask-image:linear-gradient(#000 0,rgba(0,0,0,.35) 60%,transparent 100%);mask-image:linear-gradient(#000 0,rgba(0,0,0,.35) 60%,transparent 100%)}
+a{color:inherit;text-decoration:none}button{font-family:inherit;cursor:pointer;background:none;border:0;color:inherit}
+img{display:block;max-width:100%}
+h1,h2,h3{margin:0;font-family:var(--head);font-weight:500;letter-spacing:-.01em}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:8px}
+
+.nav{display:flex;align-items:center;gap:24px;padding:16px 24px;max-width:1280px;margin:0 auto;width:100%}
+.brand{display:inline-flex;align-items:center;gap:8px;font-family:var(--head);font-weight:500;font-size:20px;letter-spacing:-.02em;color:var(--ink);white-space:nowrap;flex:0 0 auto}
+.brand img{width:28px;height:28px}
+.nlinks{display:flex;align-items:center;gap:20px}
+.nlinks a{font-size:14px;font-weight:500;color:var(--muted);white-space:nowrap;transition:color .16s var(--ease)}
+.nlinks a:hover{color:var(--ink)}
+.spacer{flex:1}
+main{flex:1}
+.chain{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 12px;border-radius:10px;background:var(--panel-2);font-weight:500;font-size:14px;color:var(--ink);transition:background-color .16s var(--ease);flex:0 0 auto;white-space:nowrap}
+.chain img{width:20px;height:20px;border-radius:50%}
+.chain:hover{background:var(--line-2)}
+.chain .cv{width:12px;height:12px;color:var(--muted)}
+.connect{display:inline-flex;align-items:center;height:40px;padding:0 16px;border-radius:10px;background:var(--card);border:1px solid var(--line-2);color:var(--ink);font-weight:500;font-size:14px;transition:background-color .16s var(--ease),border-color .16s var(--ease);flex:0 0 auto;white-space:nowrap}
+.connect:hover{border-color:var(--faint);background:var(--panel)}
+
+.hero{display:flex;flex-direction:column;align-items:center;padding:32px 20px 48px}
+h1{font-size:clamp(36px,4.6vw,48px);line-height:1.08;letter-spacing:-.025em;text-align:center;color:var(--ink);margin:0 0 32px}
+
+.card{width:min(600px,100%);background:var(--card);border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow);overflow:hidden}
+.tabs{display:flex;align-items:center;gap:4px;padding:20px 20px 16px}
+.tab{display:inline-flex;align-items:center;height:36px;padding:0 14px;border-radius:10px;font-weight:500;font-size:14px;color:var(--muted);transition:background-color .16s var(--ease),color .16s var(--ease)}
+.tab:hover{background:var(--panel-2);color:var(--ink)}
+.tab.on{background:var(--accent-soft);color:var(--accent-ink)}
+.tabs .sp{flex:1}
+.tabs .ic{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;color:var(--muted);transition:background-color .16s var(--ease),color .16s var(--ease)}
+.tabs .ic:hover{background:var(--panel-2);color:var(--ink)}
+.tabs .ic svg{width:18px;height:18px}
+
+.promo{margin:0 20px;padding:32px;border-radius:12px;background:var(--promo);display:flex;align-items:center;gap:20px}
+.promo-txt{flex:1;min-width:0}
+.promo-h{font-family:var(--head);font-weight:500;font-size:clamp(22px,3.4vw,28px);line-height:1.2;letter-spacing:-.015em;color:var(--ink);margin:0 0 8px;text-wrap:balance}
+.promo-sub{font-size:15px;line-height:1.6;color:var(--text-2);margin:0;max-width:34ch}
+.promo-grid{flex:0 0 auto;display:grid;grid-template-columns:repeat(2,auto);gap:16px}
+.pico{width:52px;height:52px;border-radius:50%;background:var(--pico-bg);box-shadow:0 0 0 1px var(--pico-ring);display:grid;place-items:center;overflow:hidden}
+.pico img{width:100%;height:100%;object-fit:contain;display:block}
+.promo-flow{flex-direction:column;align-items:stretch;gap:24px}
+.promo-flow .promo-sub{max-width:44ch}
+.flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.flow li{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px}
+.flow li+li::before{content:"";position:absolute;top:22px;right:calc(50% + 30px);width:calc(100% - 52px);height:1px;background:var(--line-2)}
+.fi{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;overflow:hidden;background:var(--pico-bg);box-shadow:0 0 0 1px var(--pico-ring);color:var(--accent-ink)}
+.fi img{width:100%;height:100%;display:block}
+.fi svg{width:20px;height:20px}
+.fi.on{background:var(--accent);color:var(--accent-on);box-shadow:none}
+.flow b{margin-top:4px;font-weight:500;font-size:14px;color:var(--ink)}
+.flow small{font-size:13px;line-height:1.4;color:var(--muted)}
+.cta-wrap{padding:20px}
+.cta{width:100%;height:60px;border-radius:12px;background:var(--accent);color:var(--accent-on);font-weight:500;font-size:16px;transition:background-color .16s var(--ease),transform .12s var(--ease)}
+.cta:hover{background:var(--accent-hover)}
+.cta:active{transform:scale(.99)}
+@media(max-width:470px){.promo{flex-direction:column;align-items:flex-start}.promo-grid{grid-template-columns:repeat(4,auto)}.promo-sub{max-width:none}}
+
+.learn{max-width:720px;margin:48px auto 0;width:100%;padding:0 24px 72px}
+.learn-h{font-size:14px;font-weight:500;color:var(--muted);text-align:center;margin:0 0 12px}
+.lrow{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:flex-start}
+.lcard{flex:0 0 auto;background:transparent;border:1px solid var(--line-2);border-radius:10px;transition:background-color .16s var(--ease),border-color .16s var(--ease)}
+.lcard>summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:8px;height:36px;padding:0 12px;font-weight:500;font-size:14px;color:var(--text-2)}
+.lcard>summary::-webkit-details-marker{display:none}
+.lcard:hover{border-color:var(--faint);background:var(--card)}.lcard:hover>summary{color:var(--ink)}
+.lcard .chev{width:6px;height:6px;border-right:1.5px solid var(--muted);border-bottom:1.5px solid var(--muted);transform:rotate(45deg);margin-top:-4px;flex-shrink:0;transition:transform .16s var(--ease)}
+.lcard[open]{order:9;flex:0 0 100%;min-width:0;background:var(--card);border-color:var(--line-2);border-radius:16px;margin-top:8px}
+.lcard[open]>summary{height:auto;padding:20px 24px 0;color:var(--muted);font-size:13px}
+.lcard[open] .chev{transform:rotate(225deg);margin-top:4px}
+.lbody{padding:4px 24px 24px;max-width:660px}
+.lbody h2{font-size:22px;line-height:1.3;color:var(--ink);margin:8px 0 4px}
+.lbody h3{font-size:15px;line-height:1.4;color:var(--ink);margin:20px 0 4px}
+.lbody p{margin:0;font-size:15px;line-height:1.7;color:var(--text-2)}
+.lbody p+p{margin-top:8px}
+.lbody ul,.lbody ol{margin:8px 0 0;padding-left:20px}
+.lbody li{font-size:15px;line-height:1.7;color:var(--text-2);margin-bottom:4px}
+.lbody a{color:var(--accent-ink);text-decoration:underline;text-underline-offset:3px}
+.lbody strong,.lbody b{color:var(--ink);font-weight:500}
+.lbody .tbl{overflow-x:auto;margin:16px 0 4px}
+.lbody table{width:100%;min-width:420px;border-collapse:collapse;font-size:14px}
+.lbody caption{text-align:left;color:var(--muted);font-size:13px;margin-bottom:8px}
+.lbody th,.lbody td{text-align:left;padding:8px 12px;border:1px solid var(--line-2);vertical-align:top;line-height:1.45}
+.lbody thead th{background:var(--panel);color:var(--ink);font-weight:500}
+.lbody tbody th{background:var(--panel);color:var(--muted);white-space:nowrap;font-weight:500}
+.lbody td{color:var(--text-2)}
+.lfaq h3{margin-top:16px;font-size:16px}
+
+footer{border-top:1px solid var(--line-2);background:var(--card)}
+.foot{max-width:1280px;margin:0 auto;display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;padding:20px 24px 24px;color:var(--muted);font-size:13px}
+.foot a{color:var(--muted);transition:color .16s var(--ease)}.foot a:hover{color:var(--ink)}.foot .sep{color:var(--faint)}
+
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,8px);background:var(--ink);color:var(--bg);border-radius:12px;padding:12px 16px;font-size:13px;box-shadow:0 16px 40px -16px rgba(13,17,28,.5);z-index:60;opacity:0;visibility:hidden;transition:opacity .2s var(--ease),transform .2s var(--ease),visibility .2s;max-width:calc(100% - 32px)}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+@media(max-width:1120px){.nlinks{display:none}}
+@media(max-width:720px){.chain span{display:none}.chain{padding:0 8px;gap:4px}}
+@media(max-width:560px){
+  .nav{padding:12px 16px;gap:8px}
+  .brand{font-size:16px}
+  .brand img{width:24px;height:24px}
+  .chain{height:36px;padding:0 8px;gap:4px}
+  .chain span{display:none}
+  .connect{height:36px;padding:0 12px;font-size:13px}
+  .hero{padding:24px 16px 40px}
+  .tabs{padding:16px 16px 12px}.promo{margin:0 16px;padding:24px}.cta-wrap{padding:16px}.cta{height:56px}
+  .learn{margin-top:40px;padding:0 16px 56px}
+}
+</style>
+<link rel="prerender" href="/dashboard/">
+<link rel="prefetch" href="/dashboard/" as="document">
+<link rel="preload" href="/dashboard/" as="document">
 </head>
 <body>
-<a class="c9b0331" href="#main">Skip to content</a>
-<header class="c285c1d c1ee2a2">
-  <div class="cc49ce8"><img src="assets/tokens/avalanche.svg" width="28" height="28" alt="Avalanche"><span>Avax Staking</span></div>
-  <nav aria-label="Main navigation"><a href="#calculator">Calculator</a><a href="#how-it-works">How staking works</a><a href="#faq">FAQ</a></nav>
-  <a class="cdfcd83 ccf3bc4" href="dashboard/">Open app <span class="c5f26ff" aria-hidden="true">&#8599;</span></a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-cv" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 6 5 5 5-5"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v5c0 4.4 3 8.4 7 10 4-1.6 7-5.6 7-10V6z"/><path d="m9 12 2 2 4-4"/></symbol>
+<symbol id="i-coins" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="9" cy="7" rx="5" ry="2.5"/><path d="M4 7v4c0 1.4 2.2 2.5 5 2.5s5-1.1 5-2.5V7"/><path d="M10 15.5c.6 1.2 2.6 2 5 2 2.8 0 5-1.1 5-2.5v-4c0-1.4-2.2-2.5-5-2.5"/><path d="M20 15v4c0 1.4-2.2 2.5-5 2.5s-5-1.1-5-2.5v-2"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/><path d="M12 14.5v2"/></symbol>
+<symbol id="i-layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9 5-9 5-9-5z"/><path d="m3 13 9 5 9-5"/></symbol>
+<symbol id="i-drop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5s-6 6.4-6 10.5a6 6 0 0 0 12 0c0-4.1-6-10.5-6-10.5z"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+<symbol id="i-server" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="7" rx="2"/><rect x="4" y="13" width="16" height="7" rx="2"/><path d="M8 7.5h.01M8 16.5h.01"/></symbol>
+<symbol id="i-gear" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M19.4 13a7.8 7.8 0 0 0 0-2l2-1.5-2-3.4-2.3 1a7.6 7.6 0 0 0-1.7-1L15 2.5h-4l-.4 2.6c-.6.3-1.2.6-1.7 1l-2.3-1-2 3.4L4.6 11a7.8 7.8 0 0 0 0 2l-2 1.5 2 3.4 2.3-1c.5.4 1.1.7 1.7 1l.4 2.6h4l.4-2.6c.6-.3 1.2-.6 1.7-1l2.3 1 2-3.4z"/></symbol>
+</defs></svg>
+
+<header class="nav">
+  <a class="brand" href="index.html" aria-label="Avax Staking home"><img src="icon.svg" alt=""><span>Avax Staking</span></a>
+  <nav class="nlinks" aria-label="Primary">
+    <a href="#overview">What is AVAX staking</a>
+    <a href="#compare">Delegate vs validate</a>
+    <a href="#how">How to stake</a>
+    <a href="#fees">Fees</a>
+    <a href="#security">Security</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+  <span class="spacer"></span>
+  <a class="chain" href="/dashboard/" style="text-decoration:none"><img src="assets/avalanche.svg" alt=""><span>Avalanche</span><svg class="cv" aria-hidden="true"><use href="#i-cv"/></svg></a>
+  <a class="connect" href="/dashboard/" style="text-decoration:none">Connect wallet</a>
 </header>
-<main class="c285c1d" id="main">
-  <nav class="c1d25e3" aria-label="Breadcrumb" style="padding-top:12px"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="dashboard/">Staking</a> <span aria-hidden="true">/</span> <span aria-current="page">Avax Staking</span></nav>
-  <section class="ca2321e" aria-labelledby="page-title">
-    <h1 id="page-title">Avax Staking<span>.</span></h1>
-    <p class="caea605">Avax Staking locks AVAX on the Avalanche P-Chain to help secure the network and earn rewards. Native delegation requires at least 25 AVAX for 14 days to one year. You retain your keys, validators charge at least 2% of rewards, and eligible rewards arrive when the term ends.</p>
-    <p class="caea605"><strong>Avax Staking earns AVAX rewards by delegating tokens to an Avalanche validator.</strong> Enter your amount to calculate rewards after validator fees.</p>
-    <p class="c1d25e3">Updated <time datetime="2026-10-09">Oct 09, 2026</time></p>
-    <div class="c8e474b" id="calculator">
-      <div class="c9c225b"><h2>AVAX staking rewards calculator</h2><span class="c4b7f58"><img src="assets/tokens/avalanche.svg" width="28" height="28" alt="">Avalanche P-Chain</span></div>
-      <div class="cd77aeb">
-        <div class="c5c4c79">
-          <div>
-            <label class="ce82ef0" for="amt">Your stake <small>Minimum 25 AVAX</small></label>
-            <div class="c2f7b1e"><input id="amt" type="number" min="25" max="3000000" step="any" value="1000" inputmode="decimal" aria-describedby="error"><span class="c2ec56c"><img src="assets/tokens/avalanche.svg" alt="AVAX" width="28" height="28">AVAX</span></div>
-            <label class="c5694d7" for="rng">Adjust stake between 25 and 10,000 AVAX</label><input class="c200cfc" id="rng" type="range" min="25" max="10000" step="25" value="1000">
-            <div class="c7625d4"><span>25 AVAX</span><span>10,000 AVAX</span></div>
-          </div>
-          <div><span class="ce82ef0" id="period-label">Staking period</span><div class="c992c15" role="group" aria-labelledby="period-label"><button type="button" data-days="14" aria-pressed="false">14 days</button><button type="button" data-days="90" aria-pressed="false">90 days</button><button type="button" data-days="180" aria-pressed="false">180 days</button><button type="button" data-days="365" aria-pressed="true">1 year</button></div></div>
-          <div><div class="cc9884b"><div><label for="apr">Gross annual rate (APR)</label><div class="c8df428"><input id="apr" type="number" min="0" max="100" step="any" value="6.5" inputmode="decimal" aria-describedby="rate-note error"><span>%</span></div></div><div><label for="fee">Validator reward fee</label><div class="c8df428"><input id="fee" type="number" min="2" max="100" step="any" value="2" inputmode="decimal" aria-describedby="rate-note error"><span>%</span></div></div></div><p class="ca1c924" id="rate-note">Enter your validator's APR and fee to calculate your return.</p><p class="cae19b9" id="error" role="status"></p></div>
-        </div>
-        <div class="c16d4c7">
-          <div aria-live="polite" aria-atomic="true"><p class="c24e00e">Your rewards over <span id="duration-label">1 year</span></p><div class="cf34f2c"><b id="rw">+63.70</b><span>AVAX</span></div><p class="c3df411"><b id="net-apr">6.37%</b> annual rate after validator fee</p></div>
-          <div class="ce0ada9"><svg id="ch" viewBox="0 0 400 84" width="400" height="84" role="img" aria-label="Reward calculation across 365 days: 63.70 AVAX. Rewards are paid at the end of the staking term."><defs><linearGradient id="gf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E84142" stop-opacity=".13"/><stop offset="1" stop-color="#E84142" stop-opacity="0"/></linearGradient></defs><path d="M0 15 H400 M0 46 H400 M0 77 H400" stroke="#ecd8d1" stroke-dasharray="3 5" fill="none"/><path id="chart-area" d="M0 76 L400 10 V80 H0 Z" fill="url(#gf)"/><path id="chart-line" d="M0 76 L400 10" stroke="#E84142" stroke-width="2.5" fill="none"/><circle id="chart-dot" cx="400" cy="10" r="4" fill="#E84142" stroke="#fff1ed" stroke-width="3"/></svg><div class="c4e6be6"><span>Reward calculation · Day 0</span><span id="chart-end">Day 365</span></div></div>
-          <div class="c6e5739"><div><span>Total at term end</span><b id="tt">1,063.70 AVAX</b></div><div><span>Annualized rewards</span><b id="annual">63.70 AVAX</b></div></div>
-          <a class="cdfcd83" href="dashboard/">Stake AVAX <span class="c5f26ff" aria-hidden="true">&#8599;</span></a><p class="c1c87ab">Native staking rewards are paid at the end of your term.</p>
-        </div>
+
+<main>
+  <section class="hero">
+    <h1>Avax Staking</h1>
+
+    <section class="card" aria-label="Avax Staking">
+      <div class="tabs">
+        <button class="tab on" type="button">Stake</button>
+        <button class="tab" type="button">Validators</button>
+        <span class="sp"></span>
+        <button class="ic gear" type="button" aria-label="Settings" data-toast="Staking settings are disabled in this demo."><svg aria-hidden="true"><use href="#i-gear"/></svg></button>
       </div>
-      <div class="c280611"><span>Gross rewards: <b id="gross">65.0000 AVAX</b> · Validator fee: <b id="commission">1.3000 AVAX</b></span><span>Simple APR · Network fees paid separately</span></div>
-    </div>
-    <div class="c83c223"><div class="cd59aab"><b>25 AVAX</b><span>minimum delegation</span></div><div class="cd59aab"><b>14–365 days</b><span>delegation term</span></div><div class="cd59aab"><b>2% minimum</b><span>fee on rewards</span></div></div>
+
+      <div class="promo promo-flow">
+        <div class="promo-txt">
+          <h2 class="promo-h">Stake AVAX from your own wallet</h2>
+          <p class="promo-sub">Delegate AVAX to a validator and sign from your wallet. Rewards pay at period end.</p>
+        </div>
+        <ol class="flow">
+          <li><span class="fi"><img src="assets/avax.svg" alt=""></span><b>AVAX</b><small>On C-Chain or P-Chain</small></li>
+          <li><span class="fi on"><svg aria-hidden="true"><use href="#i-shield"/></svg></span><b>Delegate</b><small>Or run your own validator</small></li>
+          <li><span class="fi"><svg aria-hidden="true"><use href="#i-coins"/></svg></span><b>Rewards</b><small>Returned with your stake</small></li>
+        </ol>
+      </div>
+
+      <div class="cta-wrap"><a class="cta" href="/dashboard/" style="display:flex;align-items:center;justify-content:center;text-decoration:none">Stake AVAX</a></div>
+    </section>
   </section>
-  <div class="cfe358d">
-    <div id="staking-facts" style="padding-top:24px">
-      <table class="c92d5c7">
-        <caption>Avax Staking key facts: native delegation</caption>
-        <tbody>
-          <tr><th scope="row" style="padding:12px 16px 12px 0">Network and token</th><td>Avalanche Mainnet P-Chain; native AVAX</td></tr>
-          <tr><th scope="row" style="padding:12px 16px 12px 0">What you need</th><td>A P-Chain-compatible wallet, at least 25 AVAX to delegate, and extra AVAX for transaction fees</td></tr>
-          <tr><th scope="row" style="padding:12px 16px 12px 0">Delegation term</th><td>14 days to 1 year; must fit within the validator's staking period</td></tr>
-          <tr><th scope="row" style="padding:12px 16px 12px 0">Validator fee</th><td>Minimum 2% of rewards; each validator sets its rate. Network transaction fees are separate.</td></tr>
-          <tr><th scope="row" style="padding:12px 16px 12px 0">Payout timing</th><td>Principal and eligible rewards return at the end of the delegation term</td></tr>
-          <tr><th scope="row" style="padding:12px 16px 12px 0">Custody and access</th><td>You retain your private keys; the protocol locks AVAX until maturity with no early withdrawal</td></tr>
-        </tbody>
-      </table>
-      <p class="c1d25e3">See Avalanche's <a href="https://build.avax.network/docs/primary-network/validate/how-to-stake" rel="nofollow noopener" target="_blank" style="text-decoration:underline">official staking parameters</a> for delegation limits and payouts, and its <a href="https://build.avax.network/docs/primary-network/validate/staking-for-finance-professionals" rel="nofollow noopener" target="_blank" style="text-decoration:underline">staking mechanics guide</a> for custody and locking.</p>
+
+  <section class="learn" id="learn">
+    <p class="learn-h">Learn about AVAX staking</p>
+    <div class="lrow">
+      <details class="lcard" name="learn" id="overview"><summary><span>What is AVAX staking</span><span class="chev" aria-hidden="true"></span></summary><div class="lbody"><h2>What AVAX staking is</h2>
+<p><strong>AVAX staking</strong> means locking AVAX to help secure the Avalanche network and earning rewards in return. Validators run the nodes that confirm blocks, and the AVAX staked on them is what makes the network costly to attack.</p>
+<h3>Three ways to earn on AVAX</h3>
+<ul>
+<li><strong>Delegate</strong> your AVAX to an existing validator. You keep ownership of the coins and the validator's node does the work.</li>
+<li><strong>Run your own validator.</strong> This needs a much larger stake and a node that stays online reliably.</li>
+<li><strong>Use liquid staking.</strong> You deposit AVAX with a protocol and receive a liquid token that represents your stake and can be held or moved while the underlying AVAX stays staked.</li>
+</ul>
+<h3>Which one fits</h3>
+<p>Most holders delegate or use liquid staking, because neither needs a server. For a deeper look at the P-Chain mechanics of delegation, see the sibling Avalanche Staking page. This site is an independent interface and is not an official Avalanche site.</p></div></details>
+
+      <details class="lcard" name="learn" id="compare"><summary><span>Delegate vs validate</span><span class="chev" aria-hidden="true"></span></summary><div class="lbody"><h2>Delegating vs running a validator</h2>
+<p>Both earn staking rewards, but they ask very different things of you. Delegating is a transaction; validating is an ongoing job.</p>
+<div class="tbl"><table><caption>Delegating vs running a validator</caption><thead><tr><th scope="col"></th><th scope="col">Delegate</th><th scope="col">Run a validator</th></tr></thead><tbody><tr><th scope="row">Stake needed</th><td>a much smaller minimum</td><td>a much larger minimum, set by the protocol</td></tr><tr><th scope="row">Hardware</th><td>none, the validator runs it</td><td>your own node with a stable connection</td></tr><tr><th scope="row">Fee</th><td>validator's delegation fee is deducted from your reward</td><td>you set a fee and earn it from delegators</td></tr><tr><th scope="row">Effort</th><td>pick a validator, sign, wait</td><td>keep the node updated and online, monitor uptime</td></tr></tbody></table></div>
+<h3>Liquid staking in between</h3>
+<p>Liquid staking sits apart from both. You hand AVAX to a protocol and receive a token, so you trade direct control of the validator choice for flexibility. It adds smart-contract risk on top of staking risk.</p></div></details>
+
+      <details class="lcard" name="learn" id="how"><summary><span>How to stake</span><span class="chev" aria-hidden="true"></span></summary><div class="lbody"><h2>How to stake AVAX by delegating</h2>
+<h3>Before you start</h3>
+<p>Delegation happens on the Avalanche P-Chain, so AVAX has to be moved there from the C-Chain first. Plan the lock period before you sign, because delegated AVAX cannot be withdrawn early.</p>
+<h3>Step by step</h3>
+<ol>
+<li>Connect your wallet and check that your AVAX is available for staking on the P-Chain.</li>
+<li>Choose a validator and compare its delegation fee, uptime record and remaining time.</li>
+<li>Enter the amount and pick a lock period; delegation periods run from about two weeks up to one year.</li>
+<li>Review the summary and sign the staking transaction from your own wallet.</li>
+<li>Wait for the period to end; the principal and the rewards are paid at the end, not during the lock.</li>
+</ol>
+<p>Rewards depend on the period you choose and on the validator staying online, so a longer lock does not guarantee more than a shorter one.</p></div></details>
+
+      <details class="lcard" name="learn" id="fees"><summary><span>Fees</span><span class="chev" aria-hidden="true"></span></summary><div class="lbody"><h2>What AVAX staking costs</h2>
+<h3>Validator delegation fee</h3>
+<p>Each validator sets a delegation fee, taken as a share of the reward your stake earns. A lower fee leaves more for you, but it says nothing about how reliable the node is. Compare both before you choose.</p>
+<h3>Network fees</h3>
+<p>Moving AVAX between chains and submitting a staking transaction each carry a small network fee paid in AVAX. See the Avalanche <a href="https://docs.avax.network/" target="_blank" rel="nofollow noopener">documentation</a> for how fees work.</p>
+<h3>Keep some AVAX on the C-Chain</h3>
+<p>Gas for everyday activity on the C-Chain is paid in AVAX. If you stake everything and move it all to the P-Chain, you will have none left to pay for C-Chain transactions, so keep a small balance there.</p>
+<h3>Liquid staking costs</h3>
+<p>A liquid staking protocol usually takes its own fee from rewards, and swapping the liquid token back to AVAX may involve a market price and gas.</p></div></details>
+
+      <details class="lcard" name="learn" id="security"><summary><span>Security</span><span class="chev" aria-hidden="true"></span></summary><div class="lbody"><h2>Staking safely</h2>
+<h3>Non-custodial by design</h3>
+<p>You connect your own wallet and sign every transaction yourself. This interface builds the request and shows you the details; it never holds your funds or your keys.</p>
+<h3>Before you sign</h3>
+<ul>
+<li>Check the lock period carefully. Delegated AVAX is locked until it ends and cannot be pulled out early.</li>
+<li>Choose validators with a steady uptime record; a validator that goes offline can reduce the reward for you and every other delegator.</li>
+<li>Confirm the destination address and amount in your wallet before approving.</li>
+<li>With liquid staking, remember that smart contracts can contain bugs and the liquid token can trade away from the value of the AVAX behind it.</li>
+<li>Never share your seed phrase with anyone, including anyone claiming to offer staking help.</li>
+</ul></div></details>
+
+      <details class="lcard" name="learn" id="faq"><summary><span>FAQ</span><span class="chev" aria-hidden="true"></span></summary><div class="lbody lfaq"><h2>Avax Staking FAQ</h2>
+<h3>How does AVAX staking work?</h3>
+<p>You lock AVAX for a set period to support the validators that secure Avalanche, and in return you earn staking rewards. You can delegate to an existing validator, run your own, or use a liquid staking protocol.</p>
+<h3>How long is AVAX locked when I delegate?</h3>
+<p>You choose the period when you delegate, from about two weeks up to one year. The AVAX stays locked until the period ends and cannot be withdrawn early.</p>
+<h3>When are staking rewards paid?</h3>
+<p>Delegation rewards are paid at the end of the chosen period, together with your returned principal. Nothing is paid out during the lock, and a validator's delegation fee is deducted from the reward.</p>
+<h3>Do I need to run a node to stake AVAX?</h3>
+<p>No. Delegating to a validator or using liquid staking needs only a wallet. Running a validator requires a much larger stake and a node that meets uptime requirements.</p>
+<h3>Why keep some AVAX on the C-Chain?</h3>
+<p>Gas for transactions on the C-Chain is paid in AVAX. If all your AVAX sits on the P-Chain in a stake, you will not be able to pay for C-Chain activity until the lock ends.</p>
+<h3>What is liquid AVAX staking?</h3>
+<p>You deposit AVAX into a protocol and receive a liquid token that represents your stake. The token can be held or moved while the AVAX remains staked, but it adds smart-contract risk and its market price can differ from the AVAX behind it.</p></div></details>
     </div>
-    <section class="ca03cd2 c22bbad" id="rewards" aria-labelledby="rewards-heading">
-      <div><h2 id="rewards-heading">How much can you earn<br>staking AVAX?</h2><p class="cb365b2">Your amount, annual rate, staking term, and validator fee shape your return. At 6.50% APR with a 2% reward fee, <strong>1,000 AVAX earns 63.70 AVAX over a year</strong>.</p><p class="cb365b2">Adjust the inputs above to compare amounts and terms. The network's reward formula also accounts for token supply and staking duration, so use the rate for your chosen term.</p><div class="c382b2f">Reward = stake × (APR ÷ 100) × (days ÷ 365) × (1 − fee ÷ 100)<span>Simple interest, after the validator fee and before transaction costs.</span></div></div>
-      <div><table class="c92d5c7"><caption>AVAX annual rewards by stake amount</caption><thead><tr><th scope="col">Amount staked</th><th scope="col">Gross rewards</th><th scope="col">After fee</th></tr></thead><tbody><tr><td>25 AVAX</td><td>1.625 AVAX</td><td>1.5925 AVAX</td></tr><tr><td>100 AVAX</td><td>6.50 AVAX</td><td>6.37 AVAX</td></tr><tr><td>500 AVAX</td><td>32.50 AVAX</td><td>31.85 AVAX</td></tr><tr><td>1,000 AVAX</td><td>65.00 AVAX</td><td>63.70 AVAX</td></tr><tr><td>2,000 AVAX</td><td>130.00 AVAX</td><td>127.40 AVAX</td></tr></tbody></table><p class="c1d25e3">365 days · 6.50% gross APR · 2% validator reward fee. Rewards are denominated in AVAX; their fiat value follows the token price.</p></div>
-    </section>
-    <section class="ca03cd2" id="how-it-works" aria-labelledby="how-heading">
-      <h2 id="how-heading">How native AVAX staking works</h2><p class="cb365b2">Delegate on the P-Chain and help an existing validator secure Avalanche. You choose the amount, validator, end date, and reward address.</p>
-      <div class="c327e8f"><article><h3>Prepare AVAX on the P-Chain</h3><p>Use an Avalanche-compatible wallet. Transfer C-Chain AVAX to the P-Chain when needed, and leave a balance for network transaction costs.</p></article><article><h3>Choose a validator and term</h3><p>Compare uptime, reward fees, and available capacity. Your delegation end date must fall within the validator's active staking period.</p></article><article><h3>Confirm and receive rewards</h3><p>Review the transaction in your wallet. Your AVAX stays locked for the agreed term; eligible rewards and principal are released at maturity.</p></article></div><a class="c583d22" href="dashboard/">Start Avax Staking <span aria-hidden="true">&#8599;</span></a>
-    </section>
-    <section class="ca03cd2" id="options" aria-labelledby="options-heading">
-      <h2 id="options-heading">Compare your AVAX staking options</h2><p class="cb365b2">Delegation suits token holders. Validation adds node operation. Liquid staking introduces a receipt token and protocol-specific exit rules.</p>
-      <div class="c1f4d7c"><article class="c506d59"><h3>Native delegation</h3><p>Assign your stake to an existing validator while retaining your private keys. The calculator above uses this reward and fee structure.</p><dl><div><dt>Minimum stake</dt><dd>25 AVAX</dd></div><div><dt>Term</dt><dd>14 days to 1 year</dd></div></dl></article><article class="c506d59"><h3>Run a validator</h3><p>Operate a Primary Network node, maintain availability, and earn validation rewards plus fees from delegators.</p><dl><div><dt>Minimum stake</dt><dd>2,000 AVAX</dd></div><div><dt>Term</dt><dd>48 hours to 1 year</dd></div></dl></article><article class="c506d59"><h3>Liquid staking</h3><p>Stake through a protocol and receive a token representing the position. Compare smart contract exposure, redemption queues, and liquidity.</p><dl><div><dt>Minimum stake</dt><dd>Set by the protocol</dd></div><div><dt>Exit</dt><dd>Redemption or market sale</dd></div></dl></article></div>
-    </section>
-    <section class="ca03cd2" id="fees" aria-labelledby="fees-heading"><h2 id="fees-heading">AVAX staking fees and payout timing</h2><div class="c6bbb84"><dl class="c756d66"><div><dt>Validator reward fee</dt><dd>From 2% of rewards</dd></div><div><dt>P-Chain transaction fee</dt><dd>Dynamic, paid in AVAX</dd></div><div><dt>Delegation starts</dt><dd>When the P-Chain accepts it</dd></div><div><dt>Reward payout</dt><dd>At the end of your term</dd></div><div><dt>Access to staked AVAX</dt><dd>At the confirmed end date</dd></div></dl><div class="ce60183"><h3>A 2% fee means 2% of the reward</h3><p>On <strong>65 AVAX</strong> in gross rewards, the validator receives <strong>1.30 AVAX</strong>. You receive <strong>63.70 AVAX</strong> in rewards, plus your original stake at maturity.</p><p style="margin-top:12px">Network fees are separate transaction costs. Cross-chain transfers add export and import fees. Native rewards are paid once per term; reinvest them in a new stake to compound.</p></div></div></section>
-    <section class="ca03cd2 c11e9df" id="security" aria-labelledby="security-heading"><div><h2 id="security-heading">AVAX staking security:<br>what to check</h2><p class="cb365b2">A validator's reliability affects reward eligibility. Your chosen term determines when your AVAX becomes available again.</p></div><div class="c6a14d6"><article><h3>Validator uptime and available capacity</h3><p>Review performance and the remaining term. Validations beginning from the September 22, 2026 Helicon activation require 90% uptime for rewards; earlier validations use 80%.</p></article><article><h3>Custody and transaction details</h3><p>For native delegation, the protocol locks your stake and you retain your keys. Confirm the Node ID, amount, end date, and reward address before signing. Keep recovery phrases private.</p></article><article><h3>Reward eligibility and token value</h3><p>The Primary Network has no stake slashing. A validator that misses its uptime threshold can earn zero rewards. AVAX market value can change during the lock period.</p></article></div></section>
-    <section class="ca03cd2 cf9df3f" id="faq" aria-labelledby="faq-heading"><div><h2 id="faq-heading">Avax Staking FAQ</h2><p class="cb365b2">The details behind your deposit,<br>rewards, and staking term.</p></div><div><details><summary>What is the minimum amount for Avax Staking?</summary><p>Native delegation starts at 25 AVAX. Running a Primary Network validator requires 2,000 AVAX. Keep additional AVAX available for transaction fees.</p></details><details><summary>How much can I earn staking 1,000 AVAX?</summary><p>At a gross APR of 6.50% and a 2% validator fee, 1,000 AVAX produces 65 AVAX in gross annual rewards. The validator fee is 1.30 AVAX, leaving 63.70 AVAX in annual rewards before network transaction costs. Change the APR and fee in the calculator to compare returns.</p></details><details><summary>When are AVAX staking rewards paid?</summary><p>Native delegation rewards are paid at the end of the delegation term when the validator meets the reward requirements. The staked AVAX returns at maturity. Annualized income expresses a yearly rate; the payout follows your chosen end date.</p></details><details><summary>Can I withdraw AVAX before my staking term ends?</summary><p>Native AVAX stays locked until the end date confirmed in the staking transaction. Choose a term that matches when you need access to your tokens. Liquid staking follows the withdrawal and redemption rules of the protocol you select.</p></details><details><summary>What is the difference between AVAX staking APR and APY?</summary><p>APR expresses annual rewards without reinvestment. APY includes the effect of compounding. Native AVAX rewards arrive at the end of a term; earning rewards on those rewards requires staking them again. This calculator uses APR and simple interest.</p></details><details><summary>Which chain is used for native AVAX staking?</summary><p>Native staking uses the Avalanche P-Chain. Move AVAX from the C-Chain to the P-Chain with a cross-chain transfer before delegating. Keep enough AVAX available for the export, import, and staking transaction fees.</p></details><details><summary>How do validator fees affect my AVAX rewards?</summary><p>The delegation fee is a percentage of the reward. A 2% fee on 65 AVAX in gross rewards is 1.30 AVAX, leaving 63.70 AVAX. The stake amount stays separate from this reward fee. Network transaction fees are additional.</p></details><details><summary>How do I choose a validator for AVAX staking?</summary><p>Compare observed uptime, fee, available delegation capacity, and staking end date. Your entire delegation must fit within the validator's active term. The reward uptime threshold is 90% for validations starting at or after the September 22, 2026 Helicon activation; earlier validations retain the 80% threshold.</p></details></div></section>
-    <section class="c2a3059" aria-labelledby="start-heading"><div><h2 id="start-heading">Start Avax Staking with your chosen term</h2><p>Choose your amount and term, then continue to the dashboard.</p></div><a class="cdfcd83" href="dashboard/">Start staking <span class="c5f26ff" aria-hidden="true">&#8599;</span></a></section>
-    <footer><span class="c9eaa6f">Avax Staking</span><span>Avalanche P-Chain · Rewards in AVAX</span><div><a href="#calculator">Rewards calculator</a><a href="#faq">FAQ</a></div></footer>
-  </div>
+  </section>
 </main>
-</body>
-</html>
+
+<footer>
+  <div class="foot"><span>&copy; 2026 Avax Staking</span><span class="sep">&middot;</span><a href="legal.html#privacy">Privacy</a><span class="sep">&middot;</span><a href="legal.html#terms">Terms</a><span class="sep">&middot;</span><span>Non-custodial &middot; Avalanche</span></div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+"use strict";
+var tabs=[].slice.call(document.querySelectorAll('.tab'));
+tabs.forEach(function(t){t.addEventListener('click',function(){tabs.forEach(function(x){x.classList.toggle('on',x===t);});});});
+
+var toast=document.getElementById('toast'),tT;
+function notify(m){toast.textContent=m;toast.classList.add('show');clearTimeout(tT);tT=setTimeout(function(){toast.classList.remove('show');},3000);}
+[].slice.call(document.querySelectorAll('[data-toast]')).forEach(function(b){b.addEventListener('click',function(){notify(b.getAttribute('data-toast'));});});
+
+function openHash(){var id=location.hash.slice(1);if(!id)return;var c=document.getElementById(id);if(c&&c.matches&&c.matches('.lcard[name="learn"]'))c.open=true;}
+window.addEventListener('hashchange',openHash);openHash();
+[].slice.call(document.querySelectorAll('.nlinks a')).forEach(function(a){a.addEventListener('click',function(){var c=document.getElementById(a.getAttribute('href').slice(1));if(c&&c.matches('.lcard'))c.open=true;});});
+})();
+</script>
+</body></html>
